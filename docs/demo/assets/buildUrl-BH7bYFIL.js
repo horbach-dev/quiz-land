@@ -1,0 +1,1 @@
+const i="change_app_route",_="t.me/simple_quizz_bot/app",c=!0,a=new URL("/quiz-land/demo/",window.location.origin).toString(),s=["STRICT_MATCH","WEIGHTED_SCALE"];function l(...n){const o=n.filter(Boolean).map(t=>t.replace(/^\/+|\/+$/g,"")).join("/");return new URL(o,a).toString()}export{_ as A,i as C,c as I,s as a,l as b};

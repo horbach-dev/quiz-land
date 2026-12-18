@@ -1,0 +1,1 @@
+import{u as t}from"./useQuery-CooWigsA.js";import{h as u}from"./index-CQI_zMT-.js";function o(){const{data:e,...r}=t({queryKey:["getUserData"],queryFn:u,refetchOnMount:!1});return{data:e,...r}}export{o as u};
