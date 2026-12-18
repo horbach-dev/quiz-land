@@ -1,0 +1,2 @@
+import"./index-CuaB49fE.js";async function i(t,o){const r=new URL("/quiz-land/demo/",window.location.origin);o&&!o.startsWith("local-")&&(r.hash="/quiz/"+encodeURIComponent(o));try{if(navigator.share){await navigator.share({text:t,url:r.toString()});return}await navigator.clipboard.writeText(t+`
+`+r.toString()),window.alert("Ссылка скопирована")}catch(n){if(n instanceof DOMException&&n.name==="AbortError")return;window.prompt("Скопируйте ссылку",r.toString())}}export{i as s};
