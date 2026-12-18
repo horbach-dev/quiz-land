@@ -1,0 +1,1 @@
+import{u as t}from"./useQuery-CjFoa5BP.js";import{k as u}from"./index-CMUqVfun.js";function o(){const{data:e,...r}=t({queryKey:["getUserData"],queryFn:u,refetchOnMount:!1});return{data:e,...r}}export{o as u};
